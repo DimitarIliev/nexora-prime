@@ -209,9 +209,9 @@ function ArchitectureDiagram({ reducedMotion }) {
 
 function SEO() {
   useEffect(() => {
-    const title = "Azure AI Consulting & Cloud Architecture | Nexora Prime";
+    const title = "Azure AI, Cloud & GxP Solutions | Nexora Prime";
     const description =
-      "Nexora Prime provides Azure AI consulting, cloud architecture, AI agent development, Microsoft Foundry, DevOps, security, and data solutions for businesses.";
+      "Nexora Prime delivers Azure AI consulting, cloud architecture, intelligent applications, and GxP-aware AI engineering, validation and quality solutions for regulated industries.";
     const canonicalUrl = "https://nexoraprime.cloud/";
     const imageUrl = "https://nexoraprime.cloud/favicon.ico";
 
@@ -349,6 +349,13 @@ function SEO() {
         "Azure DevOps",
         "Cloud Security",
         "Data Analytics",
+        "AI Quality Assurance",
+        "GxP Software Validation",
+        "Regulated AI Systems",
+        "Computerized System Validation",
+        "Pharmaceutical AI Solutions",
+        "AI Governance",
+        "Data Integrity",
       ],
     });
 
@@ -622,6 +629,44 @@ export default function NexoraPrime() {
           box-shadow: 0 20px 60px rgba(33,114,116,0.12);
           border-color: ${COLORS.pale};
         }
+
+.gxp-section {
+  background: linear-gradient(135deg, #0d2829 0%, #153f40 55%, #217274 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.gxp-feature {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.13);
+  border-radius: 14px;
+  padding: 1.5rem;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.gxp-feature:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.1);
+}
+
+.gxp-section .gxp-feature h3 {
+  color: #fff;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.gxp-section .gxp-feature p {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .gxp-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 
         .stat-card {
           text-align: center;
@@ -963,6 +1008,154 @@ export default function NexoraPrime() {
           </div>
         </section>
 
+
+        {/* AI & GxP SOLUTIONS */}
+        <section id="gxp" className="gxp-section"
+          style={{ padding: "7rem 2rem" }}>
+          <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+
+            <FadeIn>
+              <div style={{
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: "4rem",
+                alignItems: "center",
+                marginBottom: "3.5rem"
+              }} className="gxp-grid">
+
+                <div>
+                  <div style={{
+                    color: COLORS.pale,
+                    fontWeight: 700,
+                    fontSize: "0.78rem",
+                    letterSpacing: "0.12em",
+                    textTransform: "uppercase",
+                    marginBottom: "1rem"
+                  }}>
+                    Specialized Expertise
+                  </div>
+
+                  <h2 style={{
+                    fontFamily: "'DM Serif Display', serif",
+                    fontSize: "clamp(2rem, 3.5vw, 3rem)",
+                    color: COLORS.white,
+                    lineHeight: 1.2,
+                    marginBottom: "1.5rem"
+                  }}>
+                    AI & GxP Engineering<br />
+                    <em style={{ color: COLORS.pale }}>
+                      Built for regulated environments
+                    </em>
+                  </h2>
+
+                  <p style={{
+                    color: "rgba(255,255,255,0.72)",
+                    fontSize: "0.97rem",
+                    lineHeight: 1.8,
+                    maxWidth: 540,
+                    marginBottom: "1.5rem"
+                  }}>
+                    Bringing together enterprise AI, cloud architecture,
+                    software validation and quality engineering to help
+                    organizations adopt intelligent solutions in regulated
+                    environments.
+                  </p>
+
+                  <button
+                    className="cta-btn cta-primary"
+                    onClick={() => scrollTo("contact")}
+                  >
+                    Discuss a GxP Project →
+                  </button>
+                </div>
+
+                <div style={{
+                  border: "1px solid rgba(168,223,224,0.2)",
+                  background: "rgba(255,255,255,0.05)",
+                  borderRadius: 24,
+                  padding: "2rem"
+                }}>
+                  <div style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 12,
+                    marginBottom: "1.5rem"
+                  }}>
+                    <IconShieldCheck size={36} color={COLORS.pale} />
+                    <h3 style={{
+                      color: COLORS.white,
+                      fontSize: "1.15rem",
+                      fontWeight: 700
+                    }}>
+                      Trustworthy AI Systems
+                    </h3>
+                  </div>
+
+                  <p style={{
+                    color: "rgba(255,255,255,0.65)",
+                    fontSize: "0.9rem",
+                    lineHeight: 1.8
+                  }}>
+                    AI adoption in regulated industries requires more than
+                    intelligent models. It requires documented testing,
+                    risk-based validation, traceability, data integrity
+                    and appropriate human oversight.
+                  </p>
+                </div>
+              </div>
+            </FadeIn>
+
+            <div className="gxp-grid" style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(4, 1fr)",
+              gap: "1.25rem"
+            }}>
+              {[
+                {
+                  title: "AI Quality & Evaluation",
+                  desc: "Semantic evaluation, factual accuracy, consistency and systematic testing of AI-powered applications."
+                },
+                {
+                  title: "Validation Engineering",
+                  desc: "Support for IQ/OQ/PQ activities, documented testing, validation evidence and risk assessments."
+                },
+                {
+                  title: "Data Integrity & Traceability",
+                  desc: "Audit trails, access controls, traceability and reliable data handling across application workflows."
+                },
+                {
+                  title: "GxP Document Intelligence",
+                  desc: "Intelligent document processing, information extraction and AI-powered knowledge retrieval."
+                }
+              ].map((item, i) => (
+                <FadeIn key={item.title} delay={i * 0.08}>
+                  <div className="gxp-feature">
+                    <div style={{ marginBottom: "1rem" }}>
+                      <IconShieldCheck size={26} color={COLORS.pale} />
+                    </div>
+                    <h3>{item.title}</h3>
+                    <p>{item.desc}</p>
+                  </div>
+                </FadeIn>
+              ))}
+            </div>
+
+            <div style={{
+              marginTop: "3rem",
+              paddingTop: "1.5rem",
+              borderTop: "1px solid rgba(255,255,255,0.15)",
+              color: "rgba(255,255,255,0.6)",
+              fontSize: "0.82rem",
+              lineHeight: 1.7
+            }}>
+              Secure architecture. Risk-based validation.
+              Documented testing. Reliable AI systems.
+            </div>
+
+          </div>
+        </section>
+
+
         {/* WHY US */}
         <section id="why-us" style={{
           padding: "7rem 2rem",
@@ -1187,7 +1380,7 @@ export default function NexoraPrime() {
                 <img src="/favicon.ico" alt="Nexora Prime" className="logo-mark" style={{ borderRadius: "10px", objectFit: "contain" }} />
                 <span style={{ color: COLORS.white, fontWeight: 700 }}>Nexora<span style={{ fontFamily: "'DM Serif Display', serif", fontStyle: "italic", color: COLORS.pale }}>Prime</span></span>
               </div>
-              <div>© {new Date().getFullYear()} Nexora Prime. Azure AI consulting &amp; cloud architecture.</div>
+              <div>© {new Date().getFullYear()} Nexora Prime. Azure AI, Cloud &amp; GxP Engineering.</div>
               <div className="footer-links" style={{ display: "flex", gap: "2rem" }}>
                 {NAV_LINKS.map((l) => (
                   <button key={l} onClick={() => scrollTo(l.toLowerCase().replace(" ", "-"))}
