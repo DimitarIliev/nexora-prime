@@ -470,7 +470,7 @@ export default function NexoraPrime() {
         }
 
         .logo-mark {
-          width: 100px;
+          width: 50px;
           height: 100px;
         }
 
@@ -762,8 +762,17 @@ export default function NexoraPrime() {
           <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 68 }}>
             <button aria-label="Go to the Nexora Prime homepage" style={{ display: "flex", alignItems: "center", gap: "10px", cursor: "pointer", background: "none", border: "none", padding: 0 }} onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
               <img src="/favicon.ico" alt="Nexora Prime" className="logo-mark" style={{ borderRadius: "10px", objectFit: "contain" }} />
-              <span style={{ color: COLORS.white, fontWeight: 700, fontSize: "1.1rem", letterSpacing: "-0.01em" }}>
-                Nexora<span style={{ color: COLORS.pale, fontFamily: "'DM Serif Display', serif", fontStyle: "italic" }}>Prime</span>
+              <span
+                style={{
+                  color: COLORS.white,
+                  fontFamily: "'Michroma', sans-serif",
+                  fontWeight: 400,
+                  fontSize: "0.95rem",
+                  letterSpacing: "0.16em",
+                  textTransform: "uppercase",
+                }}
+              >
+                Nexora Prime
               </span>
             </button>
             <>
