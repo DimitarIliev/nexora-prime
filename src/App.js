@@ -1387,7 +1387,18 @@ export default function NexoraPrime() {
             <div className="footer-grid" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
               <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                 <img src="/favicon.ico" alt="Nexora Prime" className="logo-mark" style={{ borderRadius: "10px", objectFit: "contain" }} />
-                <span style={{ color: COLORS.white, fontWeight: 700 }}>Nexora<span style={{ fontFamily: "'DM Serif Display', serif", fontStyle: "italic", color: COLORS.pale }}>Prime</span></span>
+                <span
+                  style={{
+                    color: COLORS.white,
+                    fontFamily: "'Michroma', sans-serif",
+                    fontWeight: 400,
+                    fontSize: "0.95rem",
+                    letterSpacing: "0.16em",
+                    textTransform: "uppercase",
+                  }}
+                >
+                  Nexora Prime
+                </span>
               </div>
               <div>© {new Date().getFullYear()} Nexora Prime. Azure AI, Cloud &amp; GxP Engineering.</div>
               <div className="footer-links" style={{ display: "flex", gap: "2rem" }}>
